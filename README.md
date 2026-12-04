@@ -110,7 +110,7 @@ Hi! I'm **Faldy Ardiansyah**, a Software Engineering student at Politeknik Neger
 |:---:|:---|
 | 📱 Mobile | Flutter & GetX |
 | ⚙️ Backend | Go, Laravel & REST APIs |
-| 🌐 Web | React & modern web technologies |
+| 🌐 Web | React & blade modern web technologies |
 | 🗄️ Database | MySQL & data integration |
 | 🔌 API Testing | Postman |
 | 🐳 DevOps | Docker & development workflows |
