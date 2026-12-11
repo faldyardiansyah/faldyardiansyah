@@ -112,7 +112,7 @@ Hi! I'm **Faldy Ardiansyah**, a Software Engineering student at Politeknik Neger
 | ⚙️ Backend | Go, Laravel & REST APIs |
 | 🌐 Web | React & blade modern web technologies |
 | 🗄️ Database | MySQL & data integration |
-| 🔌 API Testing | Postman |
+| 🔌 API Testing | Postman & Thunder |
 | 🐳 DevOps | Docker & development workflows |
 
 </div>
