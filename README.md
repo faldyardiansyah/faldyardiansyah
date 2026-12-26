@@ -62,7 +62,7 @@ Hi! I'm **Faldy Ardiansyah**, a Software Engineering student at Politeknik Neger
 
 **🌐 Web Development**
 
-<img src="https://skillicons.dev/icons?i=react,html,css,js,python&theme=dark" alt="Web stack"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,laravel,js,python&theme=dark" alt="Web stack"/>
 
 **🔧 Tools & Workflow**
 
